@@ -1,0 +1,15 @@
+torch
+torchvision
+timm
+gradio
+albumentations
+opencv-python
+Pillow
+numpy
+matplotlib
+seaborn
+scikit-learn
+pandas
+joblib
+requests
+huggingface_hub
